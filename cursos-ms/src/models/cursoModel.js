@@ -24,6 +24,7 @@ class CursoModel {
             'UPDATE cursos SET nombre = ?, creditos = ?, docente = ? WHERE id = ?',
             [nombre, creditos, docente, id],
             callback
+            
         );
     }
 
